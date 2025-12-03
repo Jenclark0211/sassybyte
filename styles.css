@@ -26,6 +26,7 @@ body {
   background-color:var(--back);
   color: var(--text);
   text-align:center;
+  margin:5px 10px;
 }
 a {
   color:var(--glow);
