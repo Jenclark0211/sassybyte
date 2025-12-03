@@ -54,7 +54,8 @@ a:active {
   margin: 6px 10px 8px 0;
   color: var(--glow);
 }
-
+#intro {
+  padding:5px 30px;
 #daySelector {
   appearance: none;
   background: #0d1f3f;
