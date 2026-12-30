@@ -1,19 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Sassybyte.dev</title>
 
   <link rel="stylesheet" href="styles.css">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Coda:wght@400;800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Unkempt:wght@700&display=swap" rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Coda:wght@400;800&family=PT+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Unkempt:wght@700&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+    .calendar-container {
+      box-sizing: border-box;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 25px;
+      border: 3px solid teal;
+      border-radius: 16px;
+      background: #132d30;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .calendar-container * {
+      box-sizing: border-box;
+    }
+
+    .calendar-container h1 {
+      font-family: "Unkempt", cursive;
+      font-size: 2rem;
+      color: #9fffe0;
+    }
+
+    .sassy-tagline {
+      font-family: "Space Mono", monospace;
+      color: #ffffff;
+      margin-bottom: 25px;
+    }
+
+    .selector-label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    #daySelector {
+      padding: 12px;
+      border: 2px solid teal;
+      border-radius: 8px;
+      font-size: 16px;
+      background: white;
+      color: black;
+      cursor: pointer;
+    }
+
+    .day-card {
+      margin-top: 25px;
+      padding: 25px;
+      background: #204649;
+      border-radius: 12px;
+    }
+
+    #dayTitle {
+      font-size: 1.6rem;
+      color: #aaffdf;
+    }
+
+    #dayTheme {
+      display: inline-block;
+      margin: 12px 0;
+      padding: 8px 15px;
+      background: #356b65;
+      border-radius: 20px;
+      color: white;
+    }
+
+    #caption {
+      font-family: "Space Mono", monospace;
+      font-size: 1rem;
+      line-height: 1.8;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+
+    .footnote {
+      margin-top: 25px;
+      font-weight: bold;
+      color: #aaffdf;
+    }
+
+    .project-frame {
+      display: block;
+      width: 100%;
+      max-width: 900px;
+      height: 450px;
+      margin: 20px auto;
+      border: 0;
+      background: #ffffff;
+    }
+
+    .project-link {
+      display: block;
+      text-align: center;
+      margin: 10px auto 25px;
+    }
+
+    .project-link a {
+      color: #008b8b;
+      font-weight: bold;
+    }
+
+    .calendar-container select:focus-visible {
+      outline: 3px solid #aaffdf;
+      outline-offset: 3px;
+    }
+  </style>
+
 </head>
 
 <body>
 
   <!-- HEADER -->
+
   <div class="header">
     <h1>Sassybyte.dev</h1>
     <h2>Developing &amp; Designing</h2>
@@ -21,15 +137,142 @@
   </div>
 
   <!-- MASCOT -->
+
   <div class="img-container">
     <img
       src="https://live.staticflickr.com/65535/54947528408_1f3c94b9fa_n.jpg"
       id="logo"
-      alt="Sassybyte mascot">
+      alt="Sassybyte mascot"
+    >
   </div>
 
   <!-- NAVIGATION -->
+
   <nav id="navbar">
     <ul class="navmenu">
       <li><a href="#intro">About me</a></li>
-      <li><a href="https://github
+
+      <li>
+        <a href="https://github.com/Jenclark0211/JenClark0211"
+           target="_blank" rel="noopener noreferrer">
+          GitHub Profile
+        </a>
+      </li>
+
+      <li>
+        <a href="https://codepen.io/Jenclark0211"
+           target="_blank" rel="noopener noreferrer">
+          CodePen Profile
+        </a>
+      </li>
+
+      <li><a href="#showcase">My work</a></li>
+      <li><a href="#certification">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div id="container">
+
+    <!-- ABOUT ME -->
+
+    <section id="intro">
+
+      <p>
+        Welcome to Sassybyte.dev. This is a personal web page
+        I created to showcase my current, previous, and future
+        projects.
+
+        A lot of my inspiration comes from my chinchillas,
+        so you may see references to them throughout my work.
+      </p>
+
+      <p>
+        I started with HTML, moved on to CSS, and am now
+        learning JavaScript.
+
+        I began learning through freeCodeCamp and earned
+        my Responsive Web Design certification.
+
+        I'm currently working through the Full Stack Developer
+        program and continuing to expand my skills and portfolio.
+
+        Thank you for visiting my work!
+      </p>
+
+    </section>
+
+    <!-- PROJECT SHOWCASE -->
+
+    <section id="showcase">
+
+      <p>Here are some early projects</p>
+
+      <!-- FEEDBACK FORM -->
+
+      <iframe
+        class="project-frame"
+        src="https://codepen.io/Jenclark0211/embed/yyYExoV?default-tab=result"
+        title="Feedback Form"
+        loading="eager">
+      </iframe>
+
+      <div class="text">
+        Feedback Form - a freeCodeCamp certification project
+        based on a fictional insurance broker's office survey.
+      </div>
+
+      <div class="project-link">
+        <a href="https://codepen.io/Jenclark0211/pen/yyYExoV"
+           target="_blank" rel="noopener noreferrer">
+          Open Feedback Form on CodePen
+        </a>
+      </div>
+
+      <!-- EMILY'S MILKSHAKES -->
+
+      <iframe
+        class="project-frame"
+        src="https://codepen.io/Jenclark0211/embed/gbaNVmQ?default-tab=result"
+        title="Emily's Milkshakes"
+        loading="lazy">
+      </iframe>
+
+      <div class="text">
+        Emily's Milkshakes - a freeCodeCamp certification
+        project based on a fictional milkshake business.
+      </div>
+
+      <div class="project-link">
+        <a href="https://codepen.io/Jenclark0211/pen/gbaNVmQ"
+           target="_blank" rel="noopener noreferrer">
+          Open Emily's Milkshakes on CodePen
+        </a>
+      </div>
+
+      <!-- TRIBUTE PAGE -->
+
+      <iframe
+        class="project-frame"
+        src="https://codepen.io/Jenclark0211/embed/XJmPqxM?default-tab=result"
+        title="Build a Tribute Page"
+        loading="lazy">
+      </iframe>
+
+      <div class="text">
+        Build a Tribute Page - a freeCodeCamp certification
+        project about James Gosling, one of the creators of Java.
+      </div>
+
+      <div class="project-link">
+        <a href="https://codepen.io/Jenclark0211/pen/XJmPqxM"
+           target="_blank" rel="noopener noreferrer">
+          Open Tribute Page on CodePen
+        </a>
+      </div>
+
+      <!-- TECHNICAL DOCUMENTATION -->
+
+      <iframe
+        class="project-frame"
+        src="https://codepen
