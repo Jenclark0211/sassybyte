@@ -1,45 +1,33 @@
-// Refined slogans for Sassy the Chinchilla
-const sassyWeek = {
+const sassySlogans = {
   Sunday: {
-    theme: "Reset & Recharge",
-    caption: "Strategic rest fuels sharper execution. Reset today to lead stronger tomorrow.",
-    gif: "" // optional image URL
+    title: "Snoozy Sunday",
+    quote: "System entering fluff mode. Dust bath complete, hay replenished, tiny paws resting. Stay Sassy, Stay Kind, and Recharge Those Whiskers!"
   },
   Monday: {
-    theme: "Monday Motivation",
-    caption: "Confidence compiles faster than code. Begin bold, and the week will follow.",
-    gif: ""
+    title: "Monday Munchies",
+    quote: "First, we nibble. Then, we debug. Finally, we demand more treats! Stay Sassy, Stay Kind, and Keep Those Tiny Paws Typing!"
   },
   Tuesday: {
-    theme: "Debug Day",
-    caption: "Every bug is a lesson in logic. Evict errors, elevate clarity.",
-    gif: ""
+    title: "Dust Bath Debugging",
+    quote: "Got bugs? Roll in some dust, shake off the errors, and fluff up your functions! Stay Sassy, Stay Kind, and Keep Your Code Squeaky Clean!"
   },
   Wednesday: {
-    theme: "Wisdom Wednesday",
-    caption: "Indentation reflects discipline; precision reflects mindset. Structure matters in code and in thought.",
-    gif: ""
+    title: "Whisker Wisdom",
+    quote: "Trust your whiskers, follow your curiosity, and remember: even tiny paws can make BIG commits! Stay Sassy, Stay Kind, and Keep Exploring!"
   },
   Thursday: {
-    theme: "Throwback Thursday",
-    caption: "Refactoring the past sharpens the future. Yesterday’s wins are today’s foundation.",
-    gif: ""
+    title: "Thumpin' Thursday",
+    quote: "ERROR 404: Treats Not Found! Initiating emergency foot-thump protocol. Stay Sassy, Stay Kind, and Never Settle for Empty Snack Bowls!"
   },
   Friday: {
-    theme: "Feature Friday",
-    caption: "Innovation isn’t shipped—it’s launched. Deliver brilliance, not just commits.",
-    gif: ""
+    title: "Popcorn Friday",
+    quote: "Code compiled successfully! Initiating celebratory popcorn jumps in 3...2...1! Stay Sassy, Stay Kind, and Bounce Beyond Your Limits!"
   },
   Saturday: {
-    theme: "Play & Polish",
-    caption: "Experimentation breeds mastery. Play with ideas, polish with intent.",
-    gif: ""
+    title: "Sassy's Sandbox",
+    quote: "Warning: Chinchilla zoomies detected! Tabs open, whiskers twitching, and absolutely ZERO plans to behave. Stay Sassy, Stay Kind, and Code a Little Wild!"
   }
 };
-
-
-const titleEl = document.getElementById("dayTitle");
-const themeEl = document.getElementById("dayTheme");
 const captionEl = document.getElementById("caption");
 const gifEl = document.getElementById("mascotGif");
 const selector = document.getElementById("daySelector");
