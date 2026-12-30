@@ -67,3 +67,32 @@ function updateDay(day) {
   selector.setAttribute("aria-activedescendant", day);
 }
 
+document.addEventListener("DOMContentLoaded", () => {
+  const selector = document.querySelector("#day-select");
+  const title = document.querySelector("#slogan-title");
+  const quote = document.querySelector("#slogan-text");
+
+  if (!selector || !title || !quote) {
+    console.error("Sassy's Daily Byte: HTML elements not found.");
+    return;
+  }
+
+  function updateSassySlogan() {
+    const day = selector.value;
+    const slogan = sassySlogans[day];
+
+    if (!slogan) return;
+
+    title.textContent = slogan.title;
+    quote.textContent = slogan.quote;
+  }
+
+  selector.addEventListener("change", updateSassySlogan);
+
+  const today = new Date().toLocaleDateString("en-US", {
+    weekday: "long"
+  });
+
+  selector.value = today;
+  updateSassySlogan();
+});
